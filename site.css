@@ -963,3 +963,125 @@
     padding: 22px 20px 24px;
   }
 }
+
+/* Komplet: tablica sadržaja na mobitelu kao blokovi (prije odrezana) */
+@media (max-width: 680px) {
+  .bundle-table {
+    display: block;
+    min-width: 0;
+  }
+  .bundle-table tbody {
+    display: block;
+  }
+  .bundle-table thead {
+    display: none;
+  }
+  .bundle-table tr {
+    display: block;
+    padding: 16px 0;
+    border-bottom: 1px solid #d5cabe;
+  }
+  .bundle-table tbody th,
+  .bundle-table td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .bundle-table tbody th {
+    margin-bottom: 6px;
+  }
+  .bundle-table td {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .bundle-table td::before {
+    content: attr(data-label) ': ';
+    font-weight: 600;
+    color: var(--ink);
+  }
+}
+
+/* Stranice setova i kompleta: drugi poziv na upit i koraci narudžbe */
+.order-box {
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 1px solid #d5cabe;
+}
+.order-box-buy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+  margin-bottom: 28px;
+}
+.order-box-buy .detail-price small {
+  max-width: none;
+}
+.order-box-title {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.order-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: korak;
+}
+.order-steps li {
+  position: relative;
+  padding-left: 38px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  counter-increment: korak;
+}
+.order-steps li::before {
+  content: counter(korak);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--plum);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+}
+.order-steps strong {
+  color: var(--ink);
+}
+.bundle-value + .order-box-title {
+  margin-top: 32px;
+}
+@media (max-width: 900px) {
+  .order-steps {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 680px) {
+  .order-box-buy .button {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* Komplet: ušteda uz cijenu i "Kome komplet može biti koristan?" ispod vrha */
+.detail-price .price-saving {
+  margin-top: 4px;
+  font-weight: 600;
+  color: var(--plum-dark);
+}
+.fit-section .bundle-fit {
+  margin: 0;
+}
