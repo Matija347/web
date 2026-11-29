@@ -103,6 +103,8 @@ document.querySelectorAll('[data-need]').forEach((button) =>
     if (description) description.textContent = item.description;
     if (icon) icon.setAttribute('href', '#' + item.icon);
     if (cta) cta.href = item.url;
+    const order = document.querySelector('#finder-order');
+    if (order) order.dataset.select = button.dataset.need;
 
     placeFinderResult();
   }),

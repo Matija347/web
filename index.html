@@ -21,7 +21,6 @@
 
   <script defer="" src="/app.js"></script>
   <script defer="" src="/inquiry-form.js"></script>
-  <script defer="" src="/carousel.js"></script>
 </head>
 
 <body>
@@ -57,115 +56,162 @@
 
   <main id="sadrzaj">
 
+    <!-- ===== PRVI EKRAN: PROBLEM ===== -->
+    <section aria-labelledby="intro-title" class="intro-hero section">
+      <div class="wrap intro-grid">
+        <div class="intro-copy">
+          <p class="eyebrow">PREPOZNAJETE LI OVAJ TRENUTAK?</p>
+          <h1 id="intro-title">„Mama, što sad<br/> trebam <em>napraviti?</em>”</h1>
+          <p>Podsjećate, objašnjavate, potičete. Želite pomoći, a učenje ipak često ostaje zajednički posao.</p>
+          <p>Djetetu ponekad nedostaje upravo ono što odrasli lako podrazumijevaju: <strong>znanje o tome kako učiti.</strong></p>
+          <p class="intro-solution"><strong>Mozgićeve kartice za učenje</strong> i vodiči pomažu djeci u razvijanju učinkovitih strategija učenja, a odraslima daju smjernice kako ih u tome podržati.</p>
+          <div class="intro-actions">
+            <a class="button" href="#odabir">Pronađite set za svoje dijete <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+            <a class="button button-outline" href="#mozgic">Pogledajte setove <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="intro-meta">
+            <li>Za niže razrede osnovne škole</li>
+            <li>Za djecu koja znaju čitati</li>
+            <li>Kartice za dijete + vodič za roditelje</li>
+          </ul>
+        </div>
+        <figure class="intro-photo gallery-item">
+          <div class="gallery-stage">
+            <img src="/assets/products/mozgic-komplet-naslovna.jpg" alt="Mozgićev komplet — četiri seta: svaki sadrži kartice za djecu i vodič za odrasle" width="1536" height="1024" fetchpriority="high" loading="eager" decoding="async"/>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== ODABIR (FINDER) ===== -->
+    <section aria-labelledby="finder-title" class="finder-section section wrap" id="odabir">
+      <div class="finder-heading">
+        <p class="eyebrow">NE TREBA SVE ODJEDNOM</p>
+        <h2 id="finder-title">Odakle <em>krenuti?</em></h2>
+        <p>Odaberite ono što trenutačno najviše prepoznajete kod svojeg djeteta.</p>
+      </div>
+      <div class="finder">
+        <div aria-label="Što djetetu trenutačno najviše treba?" class="finder-options" role="group">
+          <button aria-pressed="true" class="selected" data-need="planiranje"><span>Teško započinje i organizira obveze.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          <button aria-pressed="false" data-need="citanje"><span>Pročita tekst, ali ga teško objasni.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          <button aria-pressed="false" data-need="mape"><span>Teško povezuje i organizira gradivo.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          <button aria-pressed="false" data-need="kartice"><span>Misli da zna, ali se teško prisjeti.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+        </div>
+        <div aria-atomic="true" aria-live="polite" class="finder-result">
+          <span class="eyebrow">MOGUĆA POČETNA TOČKA</span>
+          <svg aria-hidden="true" id="finder-icon"><use href="#plan"></use></svg>
+          <h3 id="finder-name">Planiranje učenja</h3>
+          <p id="finder-description">Ovaj set može biti početak kada djetetu treba jasniji pregled obveza i struktura učenja.</p>
+          <div class="finder-actions">
+            <a class="button" href="/setovi/planiranje-ucenja/" id="finder-cta">Detaljno o ovom setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+            <button class="button button-outline" type="button" data-select="planiranje" id="finder-order">Pošalji upit</button>
+          </div>
+        </div>
+      </div>
+      <p class="finder-footnote">Možete krenuti od jednog seta i zadržati se na koracima koji su vašem djetetu trenutačno potrebni.</p>
+    </section>
+
+
     <!-- ===== SETOVI I KOMPLET ===== -->
     <section aria-labelledby="mozgic-title" class="mozgic-section section" id="mozgic">
       <div class="wrap">
         <div class="section-top">
-          <h1 id="mozgic-title">Mozgićeve<br/><em>kartice za učenje.</em></h1>
-          <figure class="mozgic-hero-photo gallery-item">
-            <div class="gallery-stage">
-              <img src="/assets/products/mozgic-komplet-naslovna.jpg" alt="Mozgićev komplet — četiri seta: svaki sadrži kartice za djecu i vodič za odrasle" width="1536" height="1024" fetchpriority="high" loading="eager" decoding="async"/>
-            </div>
-          </figure>
+          <p class="eyebrow">UČITI KAKO UČITI — VJEŠTINA KOJA RASTE S DJETETOM</p>
+          <h2 id="mozgic-title">Upoznajte <em>Mozgića.</em></h2>
           <p>Četiri seta kartica za djecu i prateći vodiči za roditelje. Jedna ideja: pomoći djetetu da postupno nauči učiti samostalnije. Vodiči su namijenjeni prvenstveno roditeljima, a korisni su i učiteljima, stručnim suradnicima te drugim odraslim osobama koje djeci pružaju podršku u učenju.</p>
         </div>
 
-        <p class="mozgic-tagline">Učiti <em>kako</em> učiti — vještina koja raste s djetetom.</p>
+        <div class="set-grid">
+          <!-- SET 01 -->
+          <article class="set-card yellow">
+            <a class="set-card-photo gallery-stage" href="/setovi/planiranje-ucenja/" tabindex="-1" aria-hidden="true">
+              <img src="/assets/products/planiranje-set.jpg" alt="Planiranje učenja — kartice za dijete i vodič za roditelje" width="1536" height="1024" loading="lazy" decoding="async"/>
+              <span class="set-number">SET 01</span>
+            </a>
+            <div class="set-card-body">
+              <h3><a href="/setovi/planiranje-ucenja/">Planiranje učenja</a></h3>
+              <p class="set-card-problem">Kad dijete teško započinje i organizira obveze.</p>
+              <p class="set-card-outcome">Dijete uči rasporediti obveze, razložiti veće zadatke i pratiti vlastiti plan.</p>
+              <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
+              <div class="set-card-actions">
+                <a aria-label="Detaljno o setu: Planiranje učenja" class="button" href="/setovi/planiranje-ucenja/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+                <button aria-label="Pošalji upit za set: Planiranje učenja" class="button button-outline" type="button" data-select="planiranje">Pošalji upit</button>
+              </div>
+            </div>
+          </article>
 
-        <div class="product-meta">
-          <span>Za niže razrede osnovne škole</span>
-          <span>Za djecu koja znaju čitati</span>
-          <span>Kartice za dijete + vodič za roditelje</span>
+          <!-- SET 02 -->
+          <article class="set-card blue">
+            <a class="set-card-photo gallery-stage" href="/setovi/aktivno-citanje/" tabindex="-1" aria-hidden="true">
+              <img src="/assets/products/aktivno-citanje-set.jpg" alt="Aktivno čitanje — kartice za dijete i vodič za roditelje" width="1448" height="965" loading="lazy" decoding="async"/>
+              <span class="set-number">SET 02</span>
+            </a>
+            <div class="set-card-body">
+              <h3><a href="/setovi/aktivno-citanje/">Aktivno čitanje</a></h3>
+              <p class="set-card-problem">Kad dijete pročita tekst, ali ga teško objasni.</p>
+              <p class="set-card-outcome">Dijete uči razumjeti tekst, izdvojiti važno i objasniti pročitano svojim riječima.</p>
+              <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
+              <div class="set-card-actions">
+                <a aria-label="Detaljno o setu: Aktivno čitanje" class="button" href="/setovi/aktivno-citanje/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+                <button aria-label="Pošalji upit za set: Aktivno čitanje" class="button button-outline" type="button" data-select="citanje">Pošalji upit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 03 -->
+          <article class="set-card green">
+            <a class="set-card-photo gallery-stage" href="/setovi/mentalne-mape/" tabindex="-1" aria-hidden="true">
+              <img src="/assets/products/mentalne-mape-set.jpg" alt="Mentalne mape — kartice za dijete i vodič za roditelje" width="1536" height="1024" loading="lazy" decoding="async"/>
+              <span class="set-number">SET 03</span>
+            </a>
+            <div class="set-card-body">
+              <h3><a href="/setovi/mentalne-mape/">Mentalne mape</a></h3>
+              <p class="set-card-problem">Kad dijete teško povezuje i organizira gradivo.</p>
+              <p class="set-card-outcome">Dijete uči izdvojiti pojmove, povezati ih u cjelinu i ponavljati uz vlastitu mapu.</p>
+              <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
+              <div class="set-card-actions">
+                <a aria-label="Detaljno o setu: Mentalne mape" class="button" href="/setovi/mentalne-mape/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+                <button aria-label="Pošalji upit za set: Mentalne mape" class="button button-outline" type="button" data-select="mape">Pošalji upit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 04 -->
+          <article class="set-card lavender">
+            <a class="set-card-photo gallery-stage" href="/setovi/aktivno-prisjecanje/" tabindex="-1" aria-hidden="true">
+              <img src="/assets/products/aktivno-prisjecanje-set.jpg" alt="Aktivno prisjećanje — kartice za dijete i vodič za roditelje" width="1536" height="1024" loading="lazy" decoding="async"/>
+              <span class="set-number">SET 04</span>
+            </a>
+            <div class="set-card-body">
+              <h3><a href="/setovi/aktivno-prisjecanje/">Aktivno prisjećanje</a></h3>
+              <p class="set-card-problem">Kad dijete misli da zna, ali se teško prisjeti.</p>
+              <p class="set-card-outcome">Dijete uči izraditi vlastite kartice, prisjetiti se odgovora i procijeniti što još treba ponoviti.</p>
+              <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
+              <div class="set-card-actions">
+                <a aria-label="Detaljno o setu: Aktivno prisjećanje" class="button" href="/setovi/aktivno-prisjecanje/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+                <button aria-label="Pošalji upit za set: Aktivno prisjećanje" class="button button-outline" type="button" data-select="kartice">Pošalji upit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- KOMPLET -->
+          <article class="set-card komplet">
+            <a class="set-card-photo gallery-stage" href="/mozgic-komplet/" tabindex="-1" aria-hidden="true">
+              <img src="/assets/products/mozgic-komplet-detalji.jpg" alt="Mozgićev komplet — sva četiri seta Mozgićevih kartica za učenje" width="1600" height="900" loading="lazy" decoding="async"/>
+              <span class="set-number">KOMPLET</span>
+            </a>
+            <div class="set-card-body">
+              <span class="eyebrow">SVA ČETIRI PODRUČJA, JEDAN KOMPLET</span>
+              <h3><a href="/mozgic-komplet/">Mozgićev komplet</a></h3>
+              <p class="set-card-outcome">Sva četiri seta Mozgićevih kartica za učenje: planiranje, aktivno čitanje, mentalne mape i aktivno prisjećanje.</p>
+              <p class="komplet-price"><strong>89,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 89,90 €</small></p>
+              <div class="set-card-actions">
+                <a class="button light" href="/mozgic-komplet/">Detaljno o kompletu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+                <button aria-label="Pošalji upit za Mozgićev komplet" class="button button-outline light-outline" type="button" data-select="komplet">Pošalji upit</button>
+              </div>
+            </div>
+          </article>
         </div>
-
-
-        <div class="carousel product-carousel" data-carousel aria-label="Setovi i komplet">
-        <div class="carousel-track">
-        <!-- SET 01 -->
-        <article class="product yellow">
-          <a class="product-photo gallery-stage" href="/setovi/planiranje-ucenja/" tabindex="-1" aria-hidden="true">
-            <img src="/assets/products/planiranje-set.jpg" alt="Planiranje učenja — kartice za dijete i vodič za roditelje" width="1536" height="1024" loading="lazy" decoding="async"/>
-            <span class="set-number">SET 01</span>
-          </a>
-          <div class="product-copy">
-            <h3>Planiranje učenja</h3>
-            <div class="product-outcomes">
-              <p><strong>Za dijete</strong> Dijete uči rasporediti obveze, razložiti veće zadatke i pratiti vlastiti plan.</p>
-              <p><strong>Za roditelja</strong> Roditelj dobiva smjernice za strukturu, male izbore i postupno prepuštanje odgovornosti.</p>
-            </div>
-            <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
-            <a aria-label="Detaljno o setu: Planiranje učenja" class="button product-button" href="/setovi/planiranje-ucenja/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
-          </div>
-        </article>
-
-        <!-- SET 02 -->
-        <article class="product blue">
-          <a class="product-photo gallery-stage" href="/setovi/aktivno-citanje/" tabindex="-1" aria-hidden="true">
-            <img src="/assets/products/aktivno-citanje-set.jpg" alt="Aktivno čitanje — kartice za dijete i vodič za roditelje" width="1448" height="965" loading="lazy" decoding="async"/>
-            <span class="set-number">SET 02</span>
-          </a>
-          <div class="product-copy">
-            <h3>Aktivno čitanje</h3>
-            <div class="product-outcomes">
-              <p><strong>Za dijete</strong> Dijete uči razumjeti tekst, izdvojiti važno i objasniti pročitano svojim riječima.</p>
-              <p><strong>Za roditelja</strong> Roditelj dobiva smjernice kako pitanjima i primjerenom podrškom poticati razumijevanje.</p>
-            </div>
-            <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
-            <a aria-label="Detaljno o setu: Aktivno čitanje" class="button product-button" href="/setovi/aktivno-citanje/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
-          </div>
-        </article>
-
-        <!-- SET 03 -->
-        <article class="product green">
-          <a class="product-photo gallery-stage" href="/setovi/mentalne-mape/" tabindex="-1" aria-hidden="true">
-            <img src="/assets/products/mentalne-mape-set.jpg" alt="Mentalne mape — kartice za dijete i vodič za roditelje" width="1536" height="1024" loading="lazy" decoding="async"/>
-            <span class="set-number">SET 03</span>
-          </a>
-          <div class="product-copy">
-            <h3>Mentalne mape</h3>
-            <div class="product-outcomes">
-              <p><strong>Za dijete</strong> Dijete uči izdvojiti pojmove, povezati ih u cjelinu i ponavljati uz vlastitu mapu.</p>
-              <p><strong>Za roditelja</strong> Roditelj dobiva smjernice kako podržati djetetovo razmišljanje, odabir i organizaciju gradiva.</p>
-            </div>
-            <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
-            <a aria-label="Detaljno o setu: Mentalne mape" class="button product-button" href="/setovi/mentalne-mape/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
-          </div>
-        </article>
-
-        <!-- SET 04 -->
-        <article class="product lavender">
-          <a class="product-photo gallery-stage" href="/setovi/aktivno-prisjecanje/" tabindex="-1" aria-hidden="true">
-            <img src="/assets/products/aktivno-prisjecanje-set.jpg" alt="Aktivno prisjećanje — kartice za dijete i vodič za roditelje" width="1536" height="1024" loading="lazy" decoding="async"/>
-            <span class="set-number">SET 04</span>
-          </a>
-          <div class="product-copy">
-            <h3>Aktivno prisjećanje</h3>
-            <div class="product-outcomes">
-              <p><strong>Za dijete</strong> Dijete uči izraditi vlastite kartice, prisjetiti se odgovora i procijeniti što još treba ponoviti.</p>
-              <p><strong>Za roditelja</strong> Roditelj dobiva smjernice za podršku pri izradi, provjeri odgovora i postupnom osamostaljivanju.</p>
-            </div>
-            <p class="set-price"><strong>29,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 29,90 €</small></p>
-            <a aria-label="Detaljno o setu: Aktivno prisjećanje" class="button product-button" href="/setovi/aktivno-prisjecanje/">Detaljno o setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
-          </div>
-        </article>
-
-        <!-- KOMPLET -->
-        <article class="product komplet">
-          <a class="product-photo gallery-stage" href="/mozgic-komplet/" tabindex="-1" aria-hidden="true">
-            <img src="/assets/products/mozgic-komplet-detalji.jpg" alt="Mozgićev komplet — sva četiri seta Mozgićevih kartica za učenje" width="1600" height="900" loading="lazy" decoding="async"/>
-            <span class="set-number">KOMPLET</span>
-          </a>
-          <div class="product-copy">
-            <span class="eyebrow">SVA ČETIRI PODRUČJA, JEDAN KOMPLET</span>
-            <h3>Mozgićev komplet</h3>
-            <p class="komplet-lead">Sva četiri seta Mozgićevih kartica za učenje</p>
-            <p class="komplet-price"><strong>89,90 €</strong> <small class="base-price">Bazna cijena na dan 12.11.2026.: 89,90 €</small></p>
-            <a class="button light product-button" href="/mozgic-komplet/">Detaljno o kompletu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
-          </div>
-        </article>
-
-        </div>
-      </div>
 
         <div class="inside">
           <div class="inside-copy">
@@ -192,13 +238,18 @@
       </div>
     </section>
 
-    <!-- ===== PRISTUP ===== -->
-    <section aria-labelledby="approach-title" class="approach wrap section" id="pristup">
-      <div class="approach-intro">
-        <p class="eyebrow">PREPOZNAJETE LI OVAJ TRENUTAK?</p>
-        <h2 id="approach-title">„Mama, što sad<br/> trebam napraviti?”</h2>
-        <p>Podsjećate, objašnjavate, potičete. Želite pomoći, a učenje ipak često ostaje zajednički posao.</p>
-        <p>Djetetu ponekad nedostaje upravo ono što odrasli lako podrazumijevaju: <strong>znanje o tome kako učiti.</strong></p>
+    <!-- ===== KAKO FUNKCIONIRA ===== -->
+    <section aria-labelledby="approach-title" class="how-section section wrap" id="pristup">
+      <div class="how-heading">
+        <p class="eyebrow">KAKO FUNKCIONIRA</p>
+        <h2 id="approach-title">Četiri područja.<br/> <em>Vještine koje se povezuju.</em></h2>
+        <p>Kartice djetetu daju jasan sljedeći korak. Vodiči roditelju objašnjavaju svrhu aktivnosti i način na koji može podržati djetetovo razmišljanje i učenje.</p>
+      </div>
+      <div class="system-path">
+        <div><span>01</span><h3>Planiram.</h3><p>Znam što trebam napraviti i kako rasporediti obveze.</p></div>
+        <div><span>02</span><h3>Razumijem.</h3><p>Razmišljam o onome što čitam i mogu to objasniti.</p></div>
+        <div><span>03</span><h3>Povezujem.</h3><p>Organiziram pojmove i vidim kako pripadaju istoj cjelini.</p></div>
+        <div><span>04</span><h3>Prisjećam se.</h3><p>Provjeravam što znam i što još trebam ponoviti.</p></div>
       </div>
       <div class="approach-steps">
         <div>
@@ -223,6 +274,10 @@
           </div>
         </div>
       </div>
+      <div class="system-close">
+        <p>Počinjete ondje gdje vaše dijete trenutačno treba podršku. Setove možete koristiti pojedinačno, kombinirati ih i vraćati im se kako se mijenjaju zadaci i potrebe. S vremenom naučeni koraci postaju dio djetetova načina učenja.</p>
+        <a class="button" href="/mozgic-komplet/">Upoznajte cijeli sustav <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
     </section>
 
     <!-- ===== O AUTORICI ===== -->
@@ -242,75 +297,15 @@
         <div class="about-copy">
           <h3>Drago mi je, ja sam Mirela.</h3>
           <p>Psihologinja sam, majka i autorica Mozgića. Psihologiju sam diplomirala 2010. godine na Filozofskom fakultetu Sveučilišta u Zagrebu, a trenutačno sam edukantica drugog stupnja kognitivno-bihevioralnih terapija.</p>
-          <p>Već 16 godina radim u školi i svakodnevno vidim koliko način na koji djeca uče utječe na njihov uspjeh, znanje, motivaciju i, na kraju, sliku o sebi kao učenicima. Kao i svugdje u životu, mislim da je važno temelje graditi od početka, pa tako i s učenjem.</p>
-          <p>Učenje nije nešto što se samo po sebi zna i podrazumijeva. Da, netko će se možda brzo snaći sam, no ne možemo očekivati od svakog djeteta da samostalno usvoji sve vještine koje su mu potrebne da nešto dobro nauči. Zato mislim da mi kao roditelji imamo veliku moć i odgovornost da na tom početku budemo podrška i oslonac djetetu, pokažemo mu kako, a zatim ga potičemo da sve više pokušava i radi samo. Važno je da djeca već u nižim razredima počnu upoznavati i uvježbavati strategije učenja te kroz vlastito iskustvo otkrivati da mogu razumjeti i naučiti.</p>
-          <p>U ovoj sam priči i sama kao majka. Znam kako izgleda kada dijete treba učiti, a dan je bio dug, koncentracija slaba i strpljenje je na izmaku. Znam koliko je ponekad teško pronaći ravnotežu između preuzimanja zadataka na sebe i prepuštanja odgovornosti djetetu. S druge strane, poznajem i onaj osjećaj topline oko srca i ponosa kada vidimo da naše dijete napreduje i počinje samostalno primjenjivati naučene strategije.</p>
-          <p>Upravo iz tog spoja profesionalnog i osobnog iskustva nastale su Mozgićeve kartice za djecu i pripadajući vodiči za roditelje. Željela sam uzeti ono što znam iz psihologije učenja i, u kombinaciji s osobnim i profesionalnim iskustvom, pretvoriti to u nešto jednostavno, jasno i primjenjivo u svakodnevnim situacijama. Nešto što će pomoći djetetu da postupno razvija vještine učenja, a roditelju dati osjećaj da zna kako ga u tome podržati.</p>
+          <details class="about-more">
+            <summary>Pročitajte više</summary>
+            <p>Već 16 godina radim u školi i svakodnevno vidim koliko način na koji djeca uče utječe na njihov uspjeh, znanje, motivaciju i, na kraju, sliku o sebi kao učenicima. Kao i svugdje u životu, mislim da je važno temelje graditi od početka, pa tako i s učenjem.</p>
+            <p>Učenje nije nešto što se samo po sebi zna i podrazumijeva. Da, netko će se možda brzo snaći sam, no ne možemo očekivati od svakog djeteta da samostalno usvoji sve vještine koje su mu potrebne da nešto dobro nauči. Zato mislim da mi kao roditelji imamo veliku moć i odgovornost da na tom početku budemo podrška i oslonac djetetu, pokažemo mu kako, a zatim ga potičemo da sve više pokušava i radi samo. Važno je da djeca već u nižim razredima počnu upoznavati i uvježbavati strategije učenja te kroz vlastito iskustvo otkrivati da mogu razumjeti i naučiti.</p>
+            <p>U ovoj sam priči i sama kao majka. Znam kako izgleda kada dijete treba učiti, a dan je bio dug, koncentracija slaba i strpljenje je na izmaku. Znam koliko je ponekad teško pronaći ravnotežu između preuzimanja zadataka na sebe i prepuštanja odgovornosti djetetu. S druge strane, poznajem i onaj osjećaj topline oko srca i ponosa kada vidimo da naše dijete napreduje i počinje samostalno primjenjivati naučene strategije.</p>
+            <p>Upravo iz tog spoja profesionalnog i osobnog iskustva nastale su Mozgićeve kartice za djecu i pripadajući vodiči za roditelje. Željela sam uzeti ono što znam iz psihologije učenja i, u kombinaciji s osobnim i profesionalnim iskustvom, pretvoriti to u nešto jednostavno, jasno i primjenjivo u svakodnevnim situacijama. Nešto što će pomoći djetetu da postupno razvija vještine učenja, a roditelju dati osjećaj da zna kako ga u tome podržati.</p>
+          </details>
         </div>
       </div>
-    </section>
-
-    <!-- ===== SUSTAV ===== -->
-    <section class="system-overview section wrap" id="sustav" aria-labelledby="system-title">
-      <div class="system-opening">
-        <div>
-          <p class="eyebrow">MOZGIĆ KAO SUSTAV UČENJA</p>
-          <h2 id="system-title">Četiri područja.<br/> <em>Vještine koje se povezuju.</em></h2>
-        </div>
-        <div>
-          <p>Samostalno učenje uključuje više povezanih vještina: pripremiti se za rad, razumjeti gradivo, organizirati informacije i provjeriti što je naučeno. Mozgićev komplet povezuje ta područja u sustav koji dijete upoznaje i uvježbava uz vašu podršku.</p>
-          <p>Kartice djetetu daju jasan sljedeći korak. Vodiči roditelju objašnjavaju svrhu aktivnosti i način na koji može podržati djetetovo razmišljanje i učenje. Svaki set ima svoju ulogu, a zajedno daju više mogućnosti za odabir pristupa različitim zadacima.</p>
-        </div>
-      </div>
-      <div class="system-path">
-        <div><span>01</span><h3>Planiram.</h3><p>Znam što trebam napraviti i kako rasporediti obveze.</p></div>
-        <div><span>02</span><h3>Razumijem.</h3><p>Razmišljam o onome što čitam i mogu to objasniti.</p></div>
-        <div><span>03</span><h3>Povezujem.</h3><p>Organiziram pojmove i vidim kako pripadaju istoj cjelini.</p></div>
-        <div><span>04</span><h3>Prisjećam se.</h3><p>Provjeravam što znam i što još trebam ponoviti.</p></div>
-      </div>
-      <div class="home-outcomes">
-        <div>
-          <p class="eyebrow">ZA DIJETE</p>
-          <h3>Više znanja o tome kako učiti.</h3>
-          <p>Korištenjem setova dijete postupno razvija organizaciju učenja, razumijevanje pročitanoga, povezivanje gradiva i aktivno ponavljanje. Uči pratiti vlastiti rad, prepoznati gdje mu treba pomoć i odabrati što će sljedeće napraviti.</p>
-          <p>Iskustvo da može razumjeti zadatak i napraviti dio samostalno može pridonijeti sigurnosti i pozitivnijoj slici o sebi kao učeniku.</p>
-        </div>
-        <div>
-          <p class="eyebrow">ZA RODITELJA</p>
-          <h3>Jasnija uloga u pružanju podrške.</h3>
-          <p>Dobivate objašnjenja i smjernice kako djetetu približiti strategije, što od njega očekivati i koliko pomoći pružiti. Lakše prepoznajete treba li djetetu struktura, razjašnjenje pojma, drugačiji način ponavljanja ili više vremena za vježbu.</p>
-          <p>Cilj je postupno prepustiti djetetu više razmišljanja i odgovornosti, dok vaša pomoć postaje sve manje potrebna.</p>
-        </div>
-      </div>
-      <div class="system-close">
-        <p>Počinjete ondje gdje vaše dijete trenutačno treba podršku. Setove možete koristiti pojedinačno, kombinirati ih i vraćati im se kako se mijenjaju zadaci i potrebe. S vremenom naučeni koraci postaju dio djetetova načina učenja.</p>
-        <a class="button" href="/mozgic-komplet/">Upoznajte cijeli sustav <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </section>
-
-    <!-- ===== ODABIR (FINDER) ===== -->
-    <section aria-labelledby="finder-title" class="finder-section section wrap" id="odabir">
-      <div class="finder-heading">
-        <p class="eyebrow">NE TREBA SVE ODJEDNOM</p>
-        <h2 id="finder-title">Odakle <em>krenuti?</em></h2>
-        <p>Odaberite ono što trenutačno najviše prepoznajete kod svojeg djeteta.</p>
-      </div>
-      <div class="finder">
-        <div aria-label="Što djetetu trenutačno najviše treba?" class="finder-options" role="group">
-          <button aria-pressed="true" class="selected" data-need="planiranje"><span>Teško započinje i organizira obveze.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-          <button aria-pressed="false" data-need="citanje"><span>Pročita tekst, ali ga teško objasni.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-          <button aria-pressed="false" data-need="mape"><span>Teško povezuje i organizira gradivo.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-          <button aria-pressed="false" data-need="kartice"><span>Misli da zna, ali se teško prisjeti.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-        </div>
-        <div aria-atomic="true" aria-live="polite" class="finder-result">
-          <span class="eyebrow">MOGUĆA POČETNA TOČKA</span>
-          <svg aria-hidden="true" id="finder-icon"><use href="#plan"></use></svg>
-          <h3 id="finder-name">Planiranje učenja</h3>
-          <p id="finder-description">Ovaj set može biti početak kada djetetu treba jasniji pregled obveza i struktura učenja.</p>
-          <a class="text-link" href="/setovi/planiranje-ucenja/" id="finder-cta">Detaljno o ovom setu</a>
-        </div>
-      </div>
-      <p class="finder-footnote">Možete krenuti od jednog seta i zadržati se na koracima koji su vašem djetetu trenutačno potrebni.</p>
     </section>
 
     <!-- ===== PITANJA (FAQ) ===== -->
