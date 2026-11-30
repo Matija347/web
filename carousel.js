@@ -127,9 +127,15 @@
       viewport.style.setProperty('--edge-height', h ? `${h}px` : '100%');
     }
 
+    // Traka se lista samo ako je u CSS-u vodoravno pomična (npr. na računalu
+    // kartice setova mogu biti mreža, a carousel samo na mobitelu)
+    function scrollable() {
+      return getComputedStyle(track).overflowX !== 'visible';
+    }
+
     function update() {
       const i = currentIndex();
-      const last = lastIndex();
+      const last = scrollable() ? lastIndex() : 0;
       const view = perView();
 
       // Točkice: jedna po poziciji do koje se može doći
@@ -169,7 +175,7 @@
     let drag = null;
 
     track.addEventListener('pointerdown', (event) => {
-      if (event.pointerType !== 'mouse' || event.button !== 0) return;
+      if (event.pointerType !== 'mouse' || event.button !== 0 || !scrollable()) return;
       drag = {
         id: event.pointerId,
         startX: event.clientX,

@@ -21,6 +21,7 @@
 
   <script defer="" src="/app.js"></script>
   <script defer="" src="/inquiry-form.js"></script>
+  <script defer="" src="/carousel.js"></script>
 </head>
 
 <body>
@@ -83,35 +84,6 @@
       </div>
     </section>
 
-    <!-- ===== ODABIR (FINDER) ===== -->
-    <section aria-labelledby="finder-title" class="finder-section section wrap" id="odabir">
-      <div class="finder-heading">
-        <p class="eyebrow">NE TREBA SVE ODJEDNOM</p>
-        <h2 id="finder-title">Odakle <em>krenuti?</em></h2>
-        <p>Odaberite ono što trenutačno najviše prepoznajete kod svojeg djeteta.</p>
-      </div>
-      <div class="finder">
-        <div aria-label="Što djetetu trenutačno najviše treba?" class="finder-options" role="group">
-          <button aria-pressed="true" class="selected" data-need="planiranje"><span>Teško započinje i organizira obveze.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-          <button aria-pressed="false" data-need="citanje"><span>Pročita tekst, ali ga teško objasni.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-          <button aria-pressed="false" data-need="mape"><span>Teško povezuje i organizira gradivo.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-          <button aria-pressed="false" data-need="kartice"><span>Misli da zna, ali se teško prisjeti.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
-        </div>
-        <div aria-atomic="true" aria-live="polite" class="finder-result">
-          <span class="eyebrow">MOGUĆA POČETNA TOČKA</span>
-          <svg aria-hidden="true" id="finder-icon"><use href="#plan"></use></svg>
-          <h3 id="finder-name">Planiranje učenja</h3>
-          <p id="finder-description">Ovaj set može biti početak kada djetetu treba jasniji pregled obveza i struktura učenja.</p>
-          <div class="finder-actions">
-            <a class="button" href="/setovi/planiranje-ucenja/" id="finder-cta">Detaljno o ovom setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
-            <button class="button button-outline" type="button" data-select="planiranje" id="finder-order">Pošalji upit</button>
-          </div>
-        </div>
-      </div>
-      <p class="finder-footnote">Možete krenuti od jednog seta i zadržati se na koracima koji su vašem djetetu trenutačno potrebni.</p>
-    </section>
-
-
     <!-- ===== SETOVI I KOMPLET ===== -->
     <section aria-labelledby="mozgic-title" class="mozgic-section section" id="mozgic">
       <div class="wrap">
@@ -121,7 +93,8 @@
           <p>Četiri seta kartica za djecu i prateći vodiči za roditelje. Jedna ideja: pomoći djetetu da postupno nauči učiti samostalnije. Vodiči su namijenjeni prvenstveno roditeljima, a korisni su i učiteljima, stručnim suradnicima te drugim odraslim osobama koje djeci pružaju podršku u učenju.</p>
         </div>
 
-        <div class="set-grid">
+        <div class="carousel set-carousel" data-carousel aria-label="Setovi i komplet">
+        <div class="carousel-track set-grid">
           <!-- SET 01 -->
           <article class="set-card yellow">
             <a class="set-card-photo gallery-stage" href="/setovi/planiranje-ucenja/" tabindex="-1" aria-hidden="true">
@@ -212,6 +185,7 @@
             </div>
           </article>
         </div>
+        </div>
 
         <div class="inside">
           <div class="inside-copy">
@@ -237,6 +211,35 @@
         </div>
       </div>
     </section>
+
+    <!-- ===== ODABIR (FINDER) ===== -->
+    <section aria-labelledby="finder-title" class="finder-section section wrap" id="odabir">
+      <div class="finder-heading">
+        <p class="eyebrow">NE TREBA SVE ODJEDNOM</p>
+        <h2 id="finder-title">Odakle <em>krenuti?</em></h2>
+        <p>Odaberite ono što trenutačno najviše prepoznajete kod svojeg djeteta.</p>
+      </div>
+      <div class="finder">
+        <div aria-label="Što djetetu trenutačno najviše treba?" class="finder-options" role="group">
+          <button aria-pressed="true" class="selected" data-need="planiranje"><span>Teško započinje i organizira obveze.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          <button aria-pressed="false" data-need="citanje"><span>Pročita tekst, ali ga teško objasni.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          <button aria-pressed="false" data-need="mape"><span>Teško povezuje i organizira gradivo.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          <button aria-pressed="false" data-need="kartice"><span>Misli da zna, ali se teško prisjeti.</span><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+        </div>
+        <div aria-atomic="true" aria-live="polite" class="finder-result">
+          <span class="eyebrow">MOGUĆA POČETNA TOČKA</span>
+          <svg aria-hidden="true" id="finder-icon"><use href="#plan"></use></svg>
+          <h3 id="finder-name">Planiranje učenja</h3>
+          <p id="finder-description">Ovaj set može biti početak kada djetetu treba jasniji pregled obveza i struktura učenja.</p>
+          <div class="finder-actions">
+            <a class="button" href="/setovi/planiranje-ucenja/" id="finder-cta">Detaljno o ovom setu <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+            <button class="button button-outline" type="button" data-select="planiranje" id="finder-order">Pošalji upit</button>
+          </div>
+        </div>
+      </div>
+      <p class="finder-footnote">Možete krenuti od jednog seta i zadržati se na koracima koji su vašem djetetu trenutačno potrebni.</p>
+    </section>
+
 
     <!-- ===== KAKO FUNKCIONIRA ===== -->
     <section aria-labelledby="approach-title" class="how-section section wrap" id="pristup">
