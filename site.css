@@ -1085,32 +1085,3 @@
 .fit-section .bundle-fit {
   margin: 0;
 }
-
-/* Kartice setova: na računalu mreža (2 u redu), na mobitelu carousel */
-.set-carousel .carousel-track.set-grid {
-  display: grid;
-  overflow: visible;
-  scroll-snap-type: none;
-}
-@media (min-width: 681px) {
-  .set-carousel .carousel-controls,
-  .set-carousel .carousel-edge {
-    display: none;
-  }
-}
-@media (max-width: 680px) {
-  .set-carousel {
-    --carousel-slide: 88%;
-    --carousel-gap: 14px;
-  }
-  .set-carousel .carousel-track.set-grid {
-    display: flex;
-    align-items: stretch;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding-bottom: 4px;
-  }
-  .set-carousel .set-card.komplet {
-    grid-column: auto;
-  }
-}
