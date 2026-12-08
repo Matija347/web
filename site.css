@@ -625,30 +625,6 @@
   margin-top: 0;
 }
 
-/* --------------------------------------------------------------------
-   Početna bez hero dijela: "Upoznajte Mozgića" je na vrhu stranice,
-   naslov je h1 (isti izgled kao dosadašnji h2)
--------------------------------------------------------------------- */
-.section-top h1 {
-  font-size: clamp(37.1px, 4.3vw, 59.7px);
-  margin-bottom: 0;
-}
-@media (max-width: 680px) {
-  .section-top h1 {
-    font-size: 43.3px;
-  }
-}
-
-/* "Upoznajte Mozgića" je prva sekcija: manji razmak ispod zaglavlja */
-main > .mozgic-section:first-child {
-  padding-top: 64px;
-}
-@media (max-width: 680px) {
-  main > .mozgic-section:first-child {
-    padding-top: 40px;
-  }
-}
-
 /* "Upoznajte Mozgića": naslov i opis jedan ispod drugog (i na računalu) */
 .mozgic-section .section-top {
   grid-template-columns: 1fr;
@@ -658,26 +634,6 @@ main > .mozgic-section:first-child {
 }
 .mozgic-section .section-top > p {
   max-width: 720px;
-}
-
-/* Redak "Učiti kako učiti…" iznad popisa sa kvačicama (bez okvira) */
-.mozgic-tagline {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: 22.3px;
-  line-height: 1.5;
-  color: var(--ink);
-}
-.mozgic-tagline em {
-  color: var(--plum);
-}
-.mozgic-section .mozgic-tagline + .product-meta {
-  margin-top: 20px;
-}
-@media (max-width: 680px) {
-  .mozgic-tagline {
-    font-size: 20px;
-  }
 }
 
 /* Izbornik: na srednjim širinama skriva se "Kako funkcionira" (a ne prva
@@ -702,20 +658,443 @@ main > .mozgic-section:first-child {
     max-width: 760px;
     margin: 0 auto;
   }
-  .mozgic-tagline {
-    text-align: center;
-  }
   .mozgic-section .product-meta {
     justify-content: center;
   }
 }
 
-/* Prva sekcija: naslov "Mozgićeve kartice za učenje." i fotografija kompleta */
-.mozgic-hero-photo {
-  width: 100%;
-  max-width: 920px;
-  margin: 6px 0 4px;
+/* ====================================================================
+   Redizajn početne
+==================================================================== */
+
+/* --- Prvi ekran: problem ------------------------------------------ */
+.intro-hero {
+  padding-top: 56px;
+  padding-bottom: 64px;
 }
-.mozgic-hero-photo .gallery-stage {
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.intro-copy h1 {
+  font-size: clamp(40px, 4.6vw, 64px);
+  margin: 0 0 22px;
+}
+.intro-copy h1 em {
+  color: var(--plum);
+}
+.intro-copy > p {
+  max-width: 540px;
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.intro-copy > p strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+.intro-copy .intro-solution {
+  margin-top: 18px;
+  color: var(--ink);
+}
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 26px 0 20px;
+}
+.intro-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  color: var(--muted);
+}
+.intro-meta li::before {
+  content: '✓';
+  margin-right: 7px;
+  color: var(--plum);
+}
+.intro-photo {
+  margin: 0;
+}
+.intro-photo .gallery-stage {
   border-radius: 10px;
+}
+
+/* --- "Odakle krenuti?": gumbi u preporuci -------------------------- */
+.finder-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+.finder-actions .button {
+  min-height: 46px;
+  padding: 10px 18px;
+  font-size: 14px;
+  gap: 14px;
+}
+
+/* --- Setovi i komplet: kartice jedna pored/ispod druge ------------- */
+.set-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 8px;
+}
+.set-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #dbd4cb;
+  border-radius: 9px;
+  background: #faf6eb;
+}
+.set-card.blue {
+  background: #edf3f5;
+}
+.set-card.green {
+  background: #eef2e8;
+}
+.set-card.lavender {
+  background: #f0eaf3;
+}
+.set-card-photo {
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 0;
+}
+.set-card-photo > img {
+  height: 100%;
+  object-fit: contain;
+}
+.set-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 22px 24px 24px;
+}
+.set-card h3 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+.set-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.set-card h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.set-card-problem {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--plum-dark);
+}
+.set-card-outcome {
+  margin: 0 0 16px;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.set-card .set-price,
+.set-card .komplet-price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: auto 0 16px;
+}
+.set-card .set-price strong {
+  font: 400 28px/1.2 var(--serif);
+  color: var(--plum-dark);
+}
+.set-card .set-price .base-price {
+  margin: 0;
+  color: var(--muted);
+  opacity: 1;
+}
+.set-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.set-card-actions .button {
+  min-height: 46px;
+  padding: 10px 18px;
+  font-size: 14px;
+  gap: 14px;
+}
+
+/* Komplet: istaknuta kartica preko cijele širine */
+.set-card.komplet {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  background: var(--plum);
+  border-color: var(--plum);
+  color: var(--white);
+}
+.set-card.komplet .set-card-photo {
+  flex: 0 0 50%;
+  aspect-ratio: auto;
+  background: #e9e3e7;
+}
+.set-card.komplet .set-card-body {
+  justify-content: center;
+  padding: 32px 36px;
+}
+.set-card.komplet .eyebrow {
+  margin-bottom: 8px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--white);
+  opacity: 0.85;
+}
+.set-card.komplet h3,
+.set-card.komplet .set-card-outcome {
+  color: var(--white);
+}
+.set-card.komplet .set-card-outcome {
+  opacity: 0.9;
+}
+.set-card.komplet .komplet-price {
+  margin-top: 4px;
+}
+.set-card.komplet .komplet-price strong {
+  font: 400 36px/1.2 var(--serif);
+}
+.set-card.komplet .komplet-price .base-price {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.85;
+}
+.button.button-outline.light-outline {
+  border-color: #ffffffa6;
+  color: var(--white);
+}
+.button.button-outline.light-outline:hover {
+  background: #ffffff1f;
+  color: var(--white);
+}
+
+/* --- Kako funkcionira (spojeno) ------------------------------------ */
+.how-heading {
+  max-width: 760px;
+  margin-bottom: 36px;
+}
+.how-heading > p:not(.eyebrow) {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.how-section .approach-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 32px;
+  margin-top: 40px;
+}
+.how-section .system-close {
+  margin-top: 40px;
+}
+
+/* --- O autorici: "Pročitajte više" --------------------------------- */
+.about-more summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  cursor: pointer;
+  color: var(--plum);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.about-more[open] summary {
+  margin-bottom: 16px;
+}
+
+/* --- Tablet i mobitel ------------------------------------------------ */
+@media (max-width: 900px) {
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .how-section .approach-steps {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 680px) {
+  .intro-hero {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+  .intro-copy h1 {
+    font-size: 40px;
+  }
+  .intro-actions .button {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .set-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .set-card h3 {
+    font-size: 25px;
+  }
+  .set-card-body {
+    padding: 18px 20px 20px;
+  }
+  .set-card.komplet {
+    flex-direction: column;
+  }
+  .set-card.komplet .set-card-photo {
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+  .set-card.komplet .set-card-body {
+    padding: 22px 20px 24px;
+  }
+}
+
+/* Komplet: tablica sadržaja na mobitelu kao blokovi (prije odrezana) */
+@media (max-width: 680px) {
+  .bundle-table {
+    display: block;
+    min-width: 0;
+  }
+  .bundle-table tbody {
+    display: block;
+  }
+  .bundle-table thead {
+    display: none;
+  }
+  .bundle-table tr {
+    display: block;
+    padding: 16px 0;
+    border-bottom: 1px solid #d5cabe;
+  }
+  .bundle-table tbody th,
+  .bundle-table td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .bundle-table tbody th {
+    margin-bottom: 6px;
+  }
+  .bundle-table td {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .bundle-table td::before {
+    content: attr(data-label) ': ';
+    font-weight: 600;
+    color: var(--ink);
+  }
+}
+
+/* Stranice setova i kompleta: drugi poziv na upit i koraci narudžbe */
+.order-box {
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 1px solid #d5cabe;
+}
+.order-box-buy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+  margin-bottom: 28px;
+}
+.order-box-buy .detail-price small {
+  max-width: none;
+}
+.order-box-title {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.order-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: korak;
+}
+.order-steps li {
+  position: relative;
+  padding-left: 38px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  counter-increment: korak;
+}
+.order-steps li::before {
+  content: counter(korak);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--plum);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+}
+.order-steps strong {
+  color: var(--ink);
+}
+.bundle-value + .order-box-title {
+  margin-top: 32px;
+}
+@media (max-width: 900px) {
+  .order-steps {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 680px) {
+  .order-box-buy .button {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* Komplet: ušteda uz cijenu i "Kome komplet može biti koristan?" ispod vrha */
+.detail-price .price-saving {
+  margin-top: 4px;
+  font-weight: 600;
+  color: var(--plum-dark);
+}
+.fit-section .bundle-fit {
+  margin: 0;
+}
+
+/* Kartice setova: oznake "Za dijete" / "Za roditelja" iznad teksta */
+.set-card-outcome strong {
+  display: block;
+  margin-bottom: 4px;
+  font: 600 11px/1.5 var(--sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--plum);
+}
+.set-card-outcome + .set-card-outcome {
+  margin-top: -4px;
 }
