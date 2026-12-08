@@ -1085,3 +1085,16 @@
 .fit-section .bundle-fit {
   margin: 0;
 }
+
+/* Kartice setova: oznake "Za dijete" / "Za roditelja" iznad teksta */
+.set-card-outcome strong {
+  display: block;
+  margin-bottom: 4px;
+  font: 600 11px/1.5 var(--sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--plum);
+}
+.set-card-outcome + .set-card-outcome {
+  margin-top: -4px;
+}
