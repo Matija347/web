@@ -1098,3 +1098,8 @@
 .set-card-outcome + .set-card-outcome {
   margin-top: -4px;
 }
+
+/* "Odakle krenuti?": podebljan tekst opcija */
+.finder-options button span {
+  font-weight: 700;
+}
