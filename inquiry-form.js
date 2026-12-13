@@ -178,7 +178,7 @@
         </p>
 
         <button class="button" type="submit">
-          Pošalji upit <svg aria-hidden="true"><use href="#arrow"></use></svg>
+          Naruči <svg aria-hidden="true"><use href="#arrow"></use></svg>
         </button>
 
         <p class="mail-status" role="status" hidden></p>
