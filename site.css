@@ -704,13 +704,13 @@
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin: 26px 0 20px;
+  margin: 24px 0 0;
 }
 .intro-meta {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 20px;
-  margin: 0;
+  margin: 20px 0 0;
   padding: 0;
   list-style: none;
   font-size: 13px;
@@ -922,9 +922,25 @@
 
 /* --- Tablet i mobitel ------------------------------------------------ */
 @media (max-width: 900px) {
+  /* Jedan stupac: slika između uvodnog teksta i rečenice o Mozgićevim
+     karticama; natuknice i gumbi ispod nje */
   .intro-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .intro-copy {
+    display: contents;
+  }
+  .intro-photo {
+    order: 1;
+    margin: 14px 0 6px;
+  }
+  .intro-solution,
+  .intro-meta,
+  .intro-actions {
+    order: 2;
   }
   .how-section .approach-steps {
     grid-template-columns: 1fr;
@@ -1097,4 +1113,9 @@
 }
 .set-card-outcome + .set-card-outcome {
   margin-top: -4px;
+}
+
+/* "Odakle krenuti?": podebljan tekst opcija */
+.finder-options button span {
+  font-weight: 700;
 }
